@@ -63,7 +63,7 @@ _(**Tohle je originál — „Pramen" ze Sorenových zápisků.** Celá liturgie
 >
 > _Nechť je hlasů mnoho a místa čtyři, aby síla přitékala ze čtyř stran zároveň. Co jeden hlas nesebere za rok, seberou čtyři za noc._
 
-**Co to znamená:** **tohle se chystá teď.** Dračí hřbitovy → **Velehar** (Chapter 4). A vysvětluje to nemožné spojenectví: *Kult Draka je v tomhle proto, že druhý Šepot potřebuje dračí kosti a nikdo jiné nemá.*
+**Co to znamená:** **tohle se chystá teď.** Dračí hřbitovy — a hlavní hlas má znít **pod Reghedským ledovcem v Icewind Dale** (Chapter 4). A vysvětluje to nemožné spojenectví: *Kult Draka je v tomhle proto, že druhý Šepot potřebuje dračí kosti a nikdo jiné nemá.*
 
 ---
 
@@ -134,7 +134,7 @@ _(**Tohle je originál — „Pramen" ze Sorenových zápisků.** Celá liturgie
 Vedle oltáře je **Vaelisův pracovní stůl** — a na něm hráči najdou, kde kult stojí:
 
 - **Hotové, svázané, s adresami:** hromádka opisů **prvního** Šepotu. Adresy jsou vyškrtané. *Vyřízeno.*
-- **Rozdělané, s inkoustem ještě vlhkým:** opisy **druhé** sekce — Šepot Kostí. Na okraji cizí rukou: **_„Velehar. Čtyři hlasy. Do konce podzimu."_**
+- **Rozdělané, s inkoustem ještě vlhkým:** opisy **druhé** sekce — Šepot Kostí. Na okraji cizí rukou: **_„Čtyři hlasy. Náš zní pod ledem — kosti pod Reghedem. Do konce podzimu, pak průsmyky zavřou."_**
 - **Netknuté:** sekce III–VII. Vaelis se k nim nedostal. *(Kdo se ho zeptá proč, dostane odpověď: „Nemám to dovoleno. Opisuje se jen to, co se právě šeptá.")*
 
 > **Tohle je moment, kdy skupina pochopí, že nezkoumá historii.** První Šepot **doznělo** — Hollowford byl jeden z posledních hlasů. Druhý se rozjíždí. **Jsou o jeden krok pozadu, ne o tisíc let.**
@@ -159,7 +159,7 @@ Vedle oltáře je **Vaelisův pracovní stůl** — a na něm hráči najdou, kd
 - **Proč je v tom Kult Draka:** druhý a šestý Šepot potřebují draky. Kult je nástroj, ne zadavatel
 - **Po pátém Šepotu to nelze odvolat** — jen zastavit dřív
 - **Tohle není kult toužící po moci. Je to jeden tvor, který chce být bohem** — kult je jen lešení
-- **Kde se šeptá teď:** dračí hřbitovy Veleharu, do konce podzimu
+- **Kde se šeptá teď:** dračí hřbitov pod Reghedským ledovcem (Icewind Dale), do konce podzimu
 
 **Stále utajeno (mystérium pokračuje):**
 - **KDO je „Mistr"** — jméno **Sammaster** v textu není; liturgie mluví o roli, ne o osobě
@@ -174,6 +174,6 @@ Vedle oltáře je **Vaelisův pracovní stůl** — a na něm hráči najdou, kd
 ## Návaznost
 
 - Ohořelý opis z Hollowfordu → [[📜The First Whisper full ritual fragment]] · rozbor → [[✨ Scéna — Vesper předává překlad]]
-- Cesta sem: „Pramen" v Sorenových zápiscích → [[📜 Sorenova korespondence a zápisky]]
-- Most na další Šepot („kosti draků", Velehar) → **Chapter 4**
+- Cesta sem: „Pramen" v Sorenových zápiscích a zásilky na Velehar → [[📜 Sorenova korespondence a zápisky]] · [[⛏️ Velehar — vesnice a důl]]
+- Most na další Šepot („kosti draků", Icewind Dale) → **Chapter 4**
 - Sedm fází jako celek, provádějící a úrovně → [[📜 The Seven Whispers]]

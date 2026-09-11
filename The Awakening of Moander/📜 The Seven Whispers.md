@@ -3,7 +3,7 @@
 | #     | Whisper                           | Provádí                                             | Počet rituálů       | Typ místa                                             | Úroveň hráčů     |
 | ----- | --------------------------------- | --------------------------------------------------- | ------------------- | ----------------------------------------------------- | ---------------- |
 | **1** | [[🔥 Whisper 1 The Hollow Earth]] | Nízkourovňové kultní buňky (4–8 souběžných rituálů) | ~6 po celém Faerûnu | [[🏛️ The Layered Site — Hollowford's Shrine of Tyr]] | **1–4**          |
-| **2** | **Whisper of Bone**               | Středně-nízkoúrovňoví kultní poručíci (3–4 místa)   | ~4                  | Dračí hřbitovy                                        | **4–6**          |
+| **2** | **Whisper of Bone**               | Středně-nízkoúrovňoví kultní poručíci (3–4 místa)   | ~4                  | Dračí hřbitovy — hlavní hlas: Icewind Dale (pod Reghedským ledovcem) | **4–6**          |
 | **3** | **Whisper of Weave**              | Kultní mágové, „Nositelé Fialové" (2–3 místa)       | ~3                  | Netherské ruiny, uzel ley-line                        | **6–8**          |
 | **4** | **Whisper of Hunger**             | Starší Nositelé Fialové + zajatý kněz               | 1 velké místo       | Hlavní zkažená Moanderova svatyně                     | **8–10**         |
 | **5** | **Whisper of the Word**           | Vysoká rada kultu („Rada Mluvících")                | 1 místo             | Místo osudu/věštění                                   | **10–12**        |

@@ -87,7 +87,7 @@ V Baldurově Bráně Soren navíc řídí **kompartmentalizovanou buňku** — k
 Verboval a koordinoval terénní agenty pro šest rituálních míst po celém Faerûnu. **O selhání v Hollowfordu neví** — poslední zpráva od Yarrowa byla optimistická a kurýr s novinkami ještě nedorazil. Soren předpokládá, že všech šest hlasů běží k dokončení a čeká už jen na poslední signál z Reaching Wood, aby potvrdil Varanthovi.
 
 **Šepot 2 — Šepot Kostí** *(aktivně připravuje)*
-Tři dračí hřbitovy. **U tohoto obřadu chce být Soren osobně** — koordinaci na dálku tam nepovažuje za dost spolehlivou. Velehar je tranzitní bod; cestu tam plánuje po potvrzení prvního Šeptu. Zápisky v domě s modrou lucernou obsahují kurýrní trasy.
+Čtyři dračí hřbitovy; hlavní hlas na severu — **hřbitov pod Reghedským ledovcem v Icewind Dale**. **U tohoto obřadu chce být Soren osobně** — koordinaci na dálku tam nepovažuje za dost spolehlivou. Velehar je tranzitní bod (a Pramen); cestu na sever tudy plánuje po potvrzení prvního Šeptu. Zápisky v domě s modrou lucernou obsahují kurýrní trasy.
 
 **Šepot 3 — Šepot Tkaniva** *(plánuje, čas tlačí)*
 Netherské ruiny a uzly ley-line. Tady Soren potřebuje jiné Nositele Fialové — mágové na jeho vlastní úrovni. Kontakty má, síť buduje. Velehar je místo, kde se Šepot 2 a přípravy Šepotu 3 překrývají — klíčový uzel.
@@ -117,7 +117,7 @@ Netherské ruiny a uzly ley-line. Tady Soren potřebuje jiné Nositele Fialové 
 | Situace | Získají |
 |---|---|
 | Základní výslech | Velehar, stav Šepotu 1, existence Varanthosse |
-| Hluboký výslech (Insight DC 14+) | **Pramen** — chrám Pohlcujícího, kde je originál a opisovač; kurýrní trasa k dračímu hřbitovu Šepotu 2; jak Šepot 4 závisí na jeho potvrzení |
+| Hluboký výslech (Insight DC 14+) | **Pramen** — chrám Pohlcujícího pod dolem u Veleharu, kde je originál a opisovač; kurýrní trasa k dračímu hřbitovu Šepotu 2 *(na sever, pod Reghedský ledovec)*; jak Šepot 4 závisí na jeho potvrzení |
 | Kouzlo nebo extrémní tlak | Sorenovo osobní setkání s Varanthem — kde, kdy, za jakých podmínek |
 
 Soren dávkuje. Každá informace je zboží. Ale jedno neprodá za žádnou cenu: potvrzení Šepotů Varantovi — to by skupině dalo reálnou páku zastavit Šepot 4. To Soren ví a nepřizná to ani pod Suggestion, pokud hodí ZH.

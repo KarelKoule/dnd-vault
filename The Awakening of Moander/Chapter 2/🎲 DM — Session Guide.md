@@ -32,7 +32,7 @@ Kapitolu žene postupné odhalování měřítka, ne časový tlak. Každá vrst
 3. **Hollowford byl jeden ze šesti.** Skupina si myslela, že něco zastavila. Byl to jeden hlas z šesti běžících současně — a Šepot zněl dál. *(zápisky)*
 4. **Soren o jejich vítězství neví.** Zápisky jsou klidné, počítají Hollowford jako splněný. Zabili člověka, kterého tahle mašina ani nezaznamenala. *(zápisky)*
 5. **Šepty jdou po sobě přes celý Faerûn.** Existuje první, druhý… a nad Sorenem stojí Varanthos, který čeká na jeho potvrzení. *(zápisky)*
-6. **Originál leží v „Prameni" — chrámu Pohlcujícího.** Tři dny východně, Slovo vytesané v kameni, opisovač tam pracuje dál. Tam je odpověď, co probuzení dělá. *(zápisky → Kapitola 3)*
+6. **Originál leží v „Prameni" — chrámu Pohlcujícího pod dolem u Veleharu.** Totéž místo, kam míří bedny z obchodu: dvě nitky, jeden uzel. Slovo vytesané v kameni, opisovač tam pracuje dál. Tam je odpověď, co probuzení dělá. *(zápisky → Kapitola 3)*
 
 ---
 
@@ -103,9 +103,9 @@ Zápisky jsou hlavní odměna kapitoly a Soren je nevydá dobrovolně. Cesty, ja
 **Sorenovy zápisky** → [[📜 Sorenova korespondence a zápisky]]
 - Šepoty jsou sekvenční a koordinované přes celý Faerûn
 - Hollowford byl jeden ze šesti hlasů prvního Šepotu — a Soren ho stále počítá jako splněný
-- **„Pramen" — chrám Pohlcujícího**, tři dny východně: tam leží originál rituálu vytesaný v kameni → Kapitola 3
+- **„Pramen" — chrám Pohlcujícího pod dolem u Veleharu**: tam leží originál rituálu vytesaný v kameni → Kapitola 3
 - Jméno **Varanthos** nad Sorenem
-- **Velehar** jako tranzitní bod — vede k Šepotu 2
+- **Velehar** zároveň jako tranzitní bod — vede dál k Šepotu 2
 - Soren plánuje osobně dohlížet na obřad na dračích kostech
 
 **Fragment — harfenický rozbor** → [[✨ Scéna — Vesper předává překlad]]
@@ -125,8 +125,8 @@ Zápisky jsou hlavní odměna kapitoly a Soren je nevydá dobrovolně. Cesty, ja
 
 ## Most do Kapitoly 3
 
-Skupina má zápisky (*kdo, kde, kdy* — a hlavně **kde je Pramen**) a fragment (*co rituál je*). Chybí jádro: co probuzení dělá a jak ho zastavit. Odpověď je vytesaná v kameni chrámu Pohlcujícího — tři dny východně, a opisovač „V." tam právě teď opisuje pro druhý Šepot.
+Skupina má zápisky (*kdo, kde, kdy* — a hlavně **kde je Pramen**) a fragment (*co rituál je*). Chybí jádro: co probuzení dělá a jak ho zastavit. Odpověď je vytesaná v kameni chrámu Pohlcujícího — pod dolem mrtvé hornické vesnice Velehar, kam zároveň míří všechny bedny z obchodu. Opisovač „V." tam právě teď opisuje pro druhý Šepot.
 
-> Vesper: _„Pramen. Takže tam to celé začalo — a pořád to tam běží. Jestli chcete vědět, co ty Šepoty dělají, je jen jedno místo, kde to stojí celé."_
+> Vesper: _„Pramen a Velehar. Jedno místo. Bedny, opisovač, originál — všechno na jedné adrese. Takže tam to celé začalo — a pořád to tam běží. Jestli chcete vědět, co ty Šepoty dělají, je jen jedno místo, kde to stojí celé."_
 
 > Matreous *(dopis, pokud mu skupina pošle výsledky)*: _„Moanderitský obřad, opisovaný rukou Kultu Draka. To by nemělo existovat. Buďte tam opatrní — místa zasvěcená Moanderovi nikdy úplně nezemřou. Jen spí."_

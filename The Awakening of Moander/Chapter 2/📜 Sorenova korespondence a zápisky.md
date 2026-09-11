@@ -16,7 +16,7 @@ _(Kožený zápisník na stole v domě s modrou lucernou. Šifrovaný prostým p
 
 > **20. Mirtul**
 > V. zůstává u **Pramene** — opisuje pro druhý Šepot. Připomíná: originál nelze přemístit, **Slovo je v kameni**. Ať tedy opisuje rychleji.
-> Pramen: chrám Pohlcujícího, rašeliniště tři dny východně od Brány. Nikomu nesdělovat.
+> Pramen: chrám Pohlcujícího, pod starým dolem — Velehar. Nikomu nesdělovat.
 
 > **26. Mirtul**
 > První Šepot se uzavírá tento týden — všech šest hlasů.
@@ -43,9 +43,9 @@ _(Kožený zápisník na stole v domě s modrou lucernou. Šifrovaný prostým p
 1. **Hollowford byl jeden ze šesti** současně běžících „hlasů" prvního Šepotu.
 2. **Soren o jejich vítězství neví** — počítá Hollowford jako splněný. *(hlavní wow)*
 3. **Šepoty jdou po sobě** — první, druhý… operace přes celý Faerûn.
-4. **„Pramen" = chrám Pohlcujícího**, rašeliniště tři dny východně — tam leží **originál rituálu, vytesaný v kameni**, a opisovač „V." tam pracuje dál. → klíč ke Kapitole 3
+4. **„Pramen" = chrám Pohlcujícího pod starým dolem u Veleharu** — tam leží **originál rituálu, vytesaný v kameni**, a opisovač „V." tam pracuje dál. **Totéž místo, kam míří bedny z obchodu** — dvě nitky, jeden uzel. → klíč ke Kapitole 3
 5. **Varanthos** — někdo nad Sorenem; bez Sorenova potvrzení nezačne další fáze.
-6. **Velehar** — tranzitní bod k Šeptu 2 (dračí kosti); Soren tam plánuje jet **osobně**.
+6. **Velehar drží tranzitní bod k Šeptu 2** (dračí kosti) — odsud jde materiál dál na místo obřadu; Soren tudy plánuje jet **osobně**.
 
 **Co zápisky neřeknou:** kolik Šeptů celkem je · co probuzení dělá *(odpověď je v originále — chrám)* · kdo je Varanthos a kdo stojí nad ním.
 
@@ -53,12 +53,12 @@ _(Kožený zápisník na stole v domě s modrou lucernou. Šifrovaný prostým p
 
 ## Záloha — Mirrel
 
-**Modrá spona** ze Sorenova límce (nebo z domu) skrývá papírek: _„Mirrel — Skalní čtvrť, Rudá kotva, pokoj 4."_ Mirrel drží zapečetěnou kopii sítě — vydá ji jen na heslo **„modrá voda"**, jinak ji spálí. Kopie obsahuje totéž co záznamy (včetně Pramene a Veleharu).
+**Modrá spona** ze Sorenova límce (nebo z domu) skrývá papírek: _„Mirrel — Skalní čtvrť, Rudá kotva, pokoj 4."_ Mirrel drží zapečetěnou kopii sítě — vydá ji jen na heslo **„modrá voda"**, jinak ji spálí. Kopie obsahuje totéž co záznamy (včetně Pramene — Veleharu).
 
 | Co se stalo se Sorenem | K čemu je Mirrel |
 |---|---|
 | Zápisník získán v domě | Pojistka — netřeba |
-| Soren utekl se zápisníkem | **Jediná cesta k Prameni a Veleharu** — a Soren si pro kopii přijde sám |
+| Soren utekl se zápisníkem | **Jediná cesta k Prameni (Veleharu)** — a Soren si pro kopii přijde sám |
 | Soren mrtvý, dům nenalezen | Kopie nahradí celý zápisník |
 
 → [[🏙️ Baldurova Brána — Klíčová místa]] (Rudá kotva)
